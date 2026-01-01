@@ -11,7 +11,7 @@ gem "puma", ">= 5.0"
 
 # Authentication & Security
 gem 'jwt'
-gem 'bcrypt', '~> 3.1.7'
+gem 'bcrypt', '~> 3.1.21'
 gem 'rack-cors'
 
 # Frontend testler ve browser otomasyonu
